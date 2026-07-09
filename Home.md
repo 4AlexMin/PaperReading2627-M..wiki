@@ -1,6 +1,6 @@
 Welcome to the PaperReading2627-M. wiki!
 
-# A Guide to Misinformation Detection Data and Evaluation
+# A Guide to Misinformation Detection Data and Evaluation (KDD'25 Best Paper)
 
 2026-7-7
 
