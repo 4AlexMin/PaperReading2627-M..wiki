@@ -2,7 +2,7 @@ Welcome to the PaperReading2627-M. wiki!
 
 # A Guide to Misinformation Detection Data and Evaluation
 
-2026.7.7
+2026-7-7
 
 分享者：闵少杰
 
