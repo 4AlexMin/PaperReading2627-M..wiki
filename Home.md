@@ -17,3 +17,23 @@ Authors studied more than 70 existing datasets and investigated more than 40 dat
 ## Takeaways
 
 For researchers, this paper demonstrates the rigour of the experiments and the validity of proposed methods should be reinforced. It also motivates us to the a further step before early rejection of strong methods due to unrealistically high baseline settings caused by spurious correlations or other evaluation issues.
+
+
+# Personalized Federated Fine-Tuning for LLMs via Data-Driven Heterogeneous Model Architectures (www26)
+
+2026-07-14
+
+分享者：黄帆
+
+## motivation
+Existing federated LLM fine-tuning methods usually use the same model architecture for all clients. This limits personalization under highly non-IID data, because clients from different domains or tasks may require different model capacities and expert combinations. The paper therefore aims to provide data-driven, architecture-level personalization without sharing raw client data.
+
+## Main Content
+- The paper proposes FedAMoLE, a personalized federated fine-tuning framework based on LoRA experts.
+- Each client freezes the LLM backbone and fine-tunes lightweight LoRA experts.
+- Every client receives a shared expert for general knowledge and a client-specific subset of domain experts.
+- The HMoLE module allows clients to use different numbers of LoRA experts while keeping their parameters aggregatable.
+- The RSEA strategy computes client–expert similarity from embeddings and lets each expert select the most relevant clients.
+
+## Takeways
+The framework is conceptually similar to our toxicity-detection pipeline: both use LoRA-based local fine-tuning, measure similarity between clients or client representations.However, FedAMoLE packages this basic idea into a more elaborate architecture. Instead of directly selecting similar client models, it introduces shared experts, domain experts, token-level routing, heterogeneous expert counts, reverse expert-to-client selection.
