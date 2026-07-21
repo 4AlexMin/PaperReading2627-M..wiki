@@ -37,3 +37,20 @@ Existing federated LLM fine-tuning methods usually use the same model architectu
 
 ## Takeways
 The framework is conceptually similar to our toxicity-detection pipeline: both use LoRA-based local fine-tuning, measure similarity between clients or client representations.However, FedAMoLE packages this basic idea into a more elaborate architecture. Instead of directly selecting similar client models, it introduces shared experts, domain experts, token-level routing, heterogeneous expert counts, reverse expert-to-client selection.
+
+# Before It’s Too Late: A State Space Model for the Early Prediction  of Misinformation and Disinformation Engagement(WWW25)
+
+分享人：罗雅萧
+2026-07-21
+
+## Motivation
+
+Misinformation on social media often spread rapidly and can create long-term societal impacts, yet existing approaches mainly focus on detecting whether a claim is true or false rather than predicting how information will evolve over time. Moreover, social media engagement data is inherently irregular, as likes, comments, and shares occur at unpredictable time intervals, making it difficult for traditional sequence models to capture the underlying propagation dynamics.
+
+## Main Content
+
+This paper proposes IC-Mamba (Interval-Censored Mamba), a state space model designed for irregularly sampled social media engagement dynamics. IC-Mamba introduces interval-aware representations to explicitly model the time gaps between engagement events, combines relative and absolute temporal encodings to capture both short-term bursts and long-term diffusion patterns, and incorporates time-dependent state transitions to model continuous-time propagation dynamics. Furthermore, the authors design a two-tier architecture that captures both post-level engagement evolution and opinion-level diffusion across multiple related posts, enabling early prediction of viral content and long-term narrative spread.
+
+## Takeaways
+
+Misinformation detection should move beyond simply identifying whether information is false and instead focus on understanding how information spreads and predicting its future impact.
