@@ -40,8 +40,9 @@ The framework is conceptually similar to our toxicity-detection pipeline: both u
 
 # Before It’s Too Late: A State Space Model for the Early Prediction  of Misinformation and Disinformation Engagement(WWW25)
 
-分享人：罗雅萧
 2026-07-21
+
+分享者：罗雅萧
 
 ## Motivation
 
