@@ -56,7 +56,25 @@ This paper proposes IC-Mamba (Interval-Censored Mamba), a state space model desi
 
 Misinformation detection should move beyond simply identifying whether information is false and instead focus on understanding how information spreads and predicting its future impact.
 
-## Minimizing Hitting Time between Disparate Groups with Shortcut Edges (KDD'23)
+# GraphStorm: all-in-one graph machine learning framework for industry applications（KDD'24）
+
+2026-07-28
+
+分享者：杜浩然
+
+## Motivation
+
+Industrial GML remains difficult because real-world graphs are massive, heterogeneous, feature-rich or featureless, and often must be constructed from tabular data. Existing frameworks either require substantial expertise or cover only part of the workflow, motivating an end-to-end solution that balances usability, flexibility, and scalability.
+
+## Main content
+
+GraphStorm is a no-code/low-code framework covering graph construction, distributed training, inference, and deployment. Built on DistDGL, it provides scalable pipelines, built-in models, CLI and programming interfaces, and techniques for text-rich graphs, featureless or isolated nodes, and large-scale link prediction.
+
+## Takeaways
+
+GraphStorm demonstrates that GML workflows can scale from a single machine to graphs with up to 100 billion edges without code modification. Its main contribution is an integrated, production-oriented framework—not a new GNN algorithm—that makes advanced GML techniques reusable and accessible for industrial applications.
+
+# Minimizing Hitting Time between Disparate Groups with Shortcut Edges (KDD'23)
 
 2026-08-04
 
@@ -70,3 +88,5 @@ This paper adds shortcut edges between two groups to reduce cross-group hitting 
 
 ## Takeaways
 When mitigating network segregation,it is important to optimize the final cross-group accessibility directly rather than only maximizing its improvement relative to a baseline.The paper also shows a useful algorithmic lesson: average-case and worst-case objectives may require fundamentally different approximation strategies,even when they are defined from the same random-walk process.
+
+
