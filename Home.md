@@ -19,7 +19,7 @@ Authors studied more than 70 existing datasets and investigated more than 40 dat
 For researchers, this paper demonstrates the rigour of the experiments and the validity of proposed methods should be reinforced. It also motivates us to the a further step before early rejection of strong methods due to unrealistically high baseline settings caused by spurious correlations or other evaluation issues.
 
 
-# Personalized Federated Fine-Tuning for LLMs via Data-Driven Heterogeneous Model Architectures (www26)
+# Personalized Federated Fine-Tuning for LLMs via Data-Driven Heterogeneous Model Architectures (WWW'26)
 
 2026-07-14
 
@@ -89,4 +89,19 @@ This paper adds shortcut edges between two groups to reduce cross-group hitting 
 ## Takeaways
 When mitigating network segregation,it is important to optimize the final cross-group accessibility directly rather than only maximizing its improvement relative to a baseline.The paper also shows a useful algorithmic lesson: average-case and worst-case objectives may require fundamentally different approximation strategies,even when they are defined from the same random-walk process.
 
+# Specious Sites: Tracking the Spread and Sway of Spurious News Stories at Scale (S&P24)
 
+2026-8-11
+
+分享者：闵少杰
+
+## Motivation
+Currently, there lacks no automatic method for identifying and tracking narratives from online ecosystems across multiple online platforms.
+
+## 主要内容
+
+The authors crawl 1.9M articles from 1,334 unreliable news websites in 2022 and use fine-tuned MPNet embeddings with incremental DP-Means clustering to identify 52,036 narratives. They then analyze which websites originate and amplify these narratives, finding that website popularity is only weakly related to narrative influence and that small fringe sites can substantially shape later propagation. 
+
+## Takeaways
+
+The key contribution is *automatic narrative tracking* rather than *just another misinformation detector* starting from content exposure, the method reconstructs narratives and their temporal propagation to identify influential sources. It also shows that **popular sources are not necessarily the most influential**, motivating attention to small or fringe sites when studying information propagation.
