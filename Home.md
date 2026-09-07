@@ -105,3 +105,21 @@ The authors crawl 1.9M articles from 1,334 unreliable news websites in 2022 and 
 ## Takeaways
 
 The key contribution is *automatic narrative tracking* rather than *just another misinformation detector* starting from content exposure, the method reconstructs narratives and their temporal propagation to identify influential sources. It also shows that **popular sources are not necessarily the most influential**, motivating attention to small or fringe sites when studying information propagation.
+
+# IO-X: Detecting and Attributing Content-Duplicating Influence Operations on X (Twitter)
+
+2026-09-01
+
+分享者：罗雅萧
+
+## Motivation
+
+Existing influence-operation detection relies heavily on platform-released datasets, which are often retrospective, incomplete, and opaque, while restricted API access makes independent monitoring difficult. Moreover, many prior methods focus mainly on text and may miss image-based coordination. The paper therefore asks whether influence operations can be detected transparently from public data by exploiting repeated content as a coordination signal.
+
+## Main Content
+
+The paper proposes IO-X, a framework for detecting and attributing content-duplicating influence operations (CD-IOs). It starts from fact-checking reports, monitors candidate accounts, detects near-duplicate text and images using embeddings and FAISS, builds similarity graphs to identify coordinated groups, extracts topics and narratives with BERTopic and LLMs, and attributes groups using ForeignScope for foreign-linked activity and PAN for political alignment.
+
+## Takeaways
+
+Content duplication can be a strong and interpretable signal of coordination.
