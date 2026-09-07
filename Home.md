@@ -106,7 +106,7 @@ The authors crawl 1.9M articles from 1,334 unreliable news websites in 2022 and 
 
 The key contribution is *automatic narrative tracking* rather than *just another misinformation detector* starting from content exposure, the method reconstructs narratives and their temporal propagation to identify influential sources. It also shows that **popular sources are not necessarily the most influential**, motivating attention to small or fringe sites when studying information propagation.
 
-# IO-X: Detecting and Attributing Content-Duplicating Influence Operations on X (Twitter)
+# IO-X: Detecting and Attributing Content-Duplicating Influence Operations on X (WWW26)
 
 2026-09-01
 
