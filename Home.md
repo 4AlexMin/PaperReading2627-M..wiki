@@ -123,3 +123,22 @@ The paper proposes IO-X, a framework for detecting and attributing content-dupli
 ## Takeaways
 
 Content duplication can be a strong and interpretable signal of coordination.
+
+
+# Agentix: An Efficient Serving Engine for LLM Agents as General Programs（NSDI'26）
+
+2026-09-09
+
+分享者：杜浩然
+
+## Motivation
+
+Agentic applications involve multiple dependent LLM calls rather than isolated requests. Request-level scheduling overlooks their shared execution history and dependencies, causing repeated queuing and long task completion times. This motivates a serving system that optimizes entire agent programs rather than individual calls alone.
+
+## Main content
+
+Agentix tracks program execution through a shared process table and uses this context to schedule LLM calls. It introduces PLAS for sequential programs and ATLAS for parallel programs, prioritizing calls based on accumulated execution history without requiring knowledge of future calls. Batched KV-cache swapping and locality-aware routing across engines support efficient preemption and state reuse.
+
+## Takeaways
+
+Agentix shows that faster individual calls do not necessarily translate into faster agent tasks. In the evaluated settings, it achieves 4–15× higher program throughput than baseline vLLM at the same latency. Its main contribution is program-aware serving—not a new agent reasoning method—demonstrating how application-level context can improve scheduling and end-to-end efficiency without changing agent logic.
