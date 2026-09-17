@@ -142,3 +142,19 @@ Agentix tracks program execution through a shared process table and uses this co
 ## Takeaways
 
 Agentix shows that faster individual calls do not necessarily translate into faster agent tasks. In the evaluated settings, it achieves 4–15× higher program throughput than baseline vLLM at the same latency. Its main contribution is program-aware serving—not a new agent reasoning method—demonstrating how application-level context can improve scheduling and end-to-end efficiency without changing agent logic.
+
+
+# Strategies and Vulnerabilities of Participants in Venezuelan Influence Operations (USENIX Security 23)
+
+2026-9-17
+
+分享者：闵少杰
+
+## Motivation
+Existing studies of influence operations mainly analyze bots, trolls, or social-network traces, while less is known about the human participants—their motivations, organization, strategies, and responses to platform defenses. I think this is one of the few papers that has real participants or organizations, and therefore, ground-truth coordinations.
+
+## 主要内容
+The authors interview 19 participants in Venezuelan influence operations and partially validate their claims using four months of Twitter data and observations from Telegram groups. They find that participants range from paid or coerced operatives to grassroots campaigners, and that both hierarchical and decentralized groups rely heavily on coordinated hashtag promotion and reciprocal amplification. Participants also adapt to Twitter enforcement through rate limiting, backup accounts, and avoiding obvious automation.
+
+## Takeaways
+The key contribution is viewing influence operations as **human-centered collaborative systems**, rather than simply botnets or fake-account networks. The authors employed a "snowball" collection strategy to acquire real participants in IO. It also shows that **the coordination mechanisms that make influence operations effective—such as synchronized amplification and high activity—also create detectable behavioral traces**.
