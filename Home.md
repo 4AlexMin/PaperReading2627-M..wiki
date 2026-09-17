@@ -144,7 +144,7 @@ Agentix tracks program execution through a shared process table and uses this co
 Agentix shows that faster individual calls do not necessarily translate into faster agent tasks. In the evaluated settings, it achieves 4–15× higher program throughput than baseline vLLM at the same latency. Its main contribution is program-aware serving—not a new agent reasoning method—demonstrating how application-level context can improve scheduling and end-to-end efficiency without changing agent logic.
 
 
-# Strategies and Vulnerabilities of Participants in Venezuelan Influence Operations (USENIX Security 23)
+# Strategies and Vulnerabilities of Participants in Venezuelan Influence Operations (USENIX Security'23)
 
 2026-9-17
 
