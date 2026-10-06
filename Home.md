@@ -153,8 +153,24 @@ Agentix shows that faster individual calls do not necessarily translate into fas
 ## Motivation
 Existing studies of influence operations mainly analyze bots, trolls, or social-network traces, while less is known about the human participants—their motivations, organization, strategies, and responses to platform defenses. I think this is one of the few papers that has real participants or organizations, and therefore, ground-truth coordinations.
 
-## 主要内容
+## Main content
 The authors interview 19 participants in Venezuelan influence operations and partially validate their claims using four months of Twitter data and observations from Telegram groups. They find that participants range from paid or coerced operatives to grassroots campaigners, and that both hierarchical and decentralized groups rely heavily on coordinated hashtag promotion and reciprocal amplification. Participants also adapt to Twitter enforcement through rate limiting, backup accounts, and avoiding obvious automation.
 
 ## Takeaways
 The key contribution is viewing influence operations as **human-centered collaborative systems**, rather than simply botnets or fake-account networks. The authors employed a "snowball" collection strategy to acquire real participants in influence operations. It also shows that the coordination mechanisms that make influence operations effective—such as synchronized amplification and high activity—also create **detectable behavioral traces**.
+
+
+# GraphCogent: Mitigating LLMs’ Working Memory Constraints via Multi-Agent Collaboration in Complex Graph Understanding（WWW'26）
+
+2026-10-6
+
+分享者: 杜浩然
+
+## Motivation
+Complex graph tasks require LLMs to interpret graph representations, retain structural information, and coordinate computation. Text-based reasoning can accumulate errors, while fixed toolsets and unrestricted code generation introduce coverage and execution limitations. This motivates a framework that separates graph understanding, data management, and tool execution to reduce the burden on individual model calls.
+
+## Main content
+GraphCogent organizes agents into Sensory, Buffer, and Execution modules. Sensory standardizes textual graph inputs, Buffer maintains indexed graph representations across formats, and Execution invokes available tools or requests task-specific tool creation. TPI uses supervised training on reasoning-and-tool demonstrations, while CMPO applies preference optimization to improve decisions between tool invocation and creation. The paper also introduces Graph4real, covering 21 tasks across four domains.
+
+## Takeaways
+The evaluated system improves graph-task accuracy and code executability, with token savings varying across tasks and baselines. Its central insight is to externalize graph state and constrain code generation, allowing LLMs to focus on task interpretation and tool decisions. GraphCogent demonstrates how structured data management and capability-aware tool use can make graph reasoning more reliable without requiring the model to maintain every intermediate state or generate an entire solution program.
