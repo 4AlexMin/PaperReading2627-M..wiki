@@ -163,6 +163,8 @@ The key contribution is viewing influence operations as **human-centered collabo
 
 2026-9-30
 
+分享者：罗雅萧
+
 ## Motivation
 Existing studies on coordinated inauthentic activity (CoIA) primarily focus on individual social media platforms, overlooking coordinated influence campaigns that operate across multiple platforms. Moreover, existing detection methods often rely on either behavioral similarity or network centrality, potentially missing complex coordination patterns.
 
