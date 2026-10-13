@@ -159,6 +159,19 @@ The authors interview 19 participants in Venezuelan influence operations and par
 ## Takeaways
 The key contribution is viewing influence operations as **human-centered collaborative systems**, rather than simply botnets or fake-account networks. The authors employed a "snowball" collection strategy to acquire real participants in influence operations. It also shows that the coordination mechanisms that make influence operations effective—such as synchronized amplification and high activity—also create **detectable behavioral traces**.
 
+# Exposing Cross-Platform Coordinated Inauthentic Activity in the Run-Up to the 2024 U.S. Election (WWW'25)
+
+2026-9-30
+
+## Motivation
+Existing studies on coordinated inauthentic activity (CoIA) primarily focus on individual social media platforms, overlooking coordinated influence campaigns that operate across multiple platforms. Moreover, existing detection methods often rely on either behavioral similarity or network centrality, potentially missing complex coordination patterns.
+
+## Main Content
+The paper proposes an unsupervised network-based framework to detect intra- and cross-platform coordination across X, Telegram, and Facebook during the 2024 U.S. Election. It constructs user similarity networks based on shared URLs and textual content, combining edge weights, eigenvector centrality, and network density to identify coordinated communities. It further analyzes the narratives, credibility, AI-generated content, and engagement associated with these communities, revealing coordinated amplification of partisan, conspiratorial, and low-credibility information.
+
+## Takeaways
+Cross-platform analysis reveals coordinated activities that single-platform detection may miss. URL-sharing and text-based coordination capture largely distinct groups, demonstrating the importance of combining multiple behavioral signals. However, behavioral similarity alone cannot establish malicious intent, and stronger statistical validation is needed to distinguish deliberate coordination from organic similarities.
+
 
 # GraphCogent: Mitigating LLMs’ Working Memory Constraints via Multi-Agent Collaboration in Complex Graph Understanding（WWW'26）
 
