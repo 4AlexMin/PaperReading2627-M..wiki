@@ -174,6 +174,21 @@ The authors interview 19 participants in Venezuelan influence operations and par
 ## Takeaways
 The key contribution is viewing influence operations as **human-centered collaborative systems**, rather than simply botnets or fake-account networks. The authors employed a "snowball" collection strategy to acquire real participants in influence operations. It also shows that the coordination mechanisms that make influence operations effective—such as synchronized amplification and high activity—also create **detectable behavioral traces**.
 
+# From shallow humor to metaphor: Towards label-free harmful meme detection via lmm agent self-improvement
+
+2026-09-22
+
+分享者：黄帆
+
+## Motivation
+Existing harmful meme detection methods rely heavily on labeled data, making them costly and difficult to adapt to rapidly evolving harmful content. Moreover, LMMs often struggle to identify subtle harmful meanings conveyed through implicit multimodal expressions.
+
+## Main Content
+The paper proposes ALARM, a label-free harmful meme detection framework based on LMM agent self-improvement. First, confidence-based explicit meme identification selects high-confidence samples and assigns pseudo-labels. Second, pairwise learning-guided agent self-improvement constructs contrastive harmful–benign meme pairs, enabling the LMM agent to extract experiences and refine high-level detection references for identifying subtle harmful memes.
+
+## Takeaways
+ALARM demonstrates that easy-to-detect unlabeled samples can provide valuable knowledge for more challenging cases, enabling effective detection without manual annotations or model fine-tuning. This offers a promising direction for scalable and adaptive content moderation through agent self-improvement.
+
 # Exposing Cross-Platform Coordinated Inauthentic Activity in the Run-Up to the 2024 U.S. Election (WWW'25)
 
 2026-9-30
