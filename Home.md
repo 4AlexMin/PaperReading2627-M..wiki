@@ -106,6 +106,21 @@ The authors crawl 1.9M articles from 1,334 unreliable news websites in 2022 and 
 
 The key contribution is *automatic narrative tracking* rather than *just another misinformation detector* starting from content exposure, the method reconstructs narratives and their temporal propagation to identify influential sources. It also shows that **popular sources are not necessarily the most influential**, motivating attention to small or fringe sites when studying information propagation.
 
+# ContiGuard: A Framework for Continual Toxicity Detection Against Evolving Evasive Perturbations (WWW'26)
+
+2026-8-18
+
+分享者：黄帆
+
+## Motivation
+Existing toxicity detectors struggle with evolving evasive perturbations, while continual learning faces catastrophic forgetting, semantic corruption, and noisy features across different perturbation types.
+
+## Main Content
+The paper proposes ContiGuard, a continual toxicity detection framework integrating three strategies: LLM-powered semantic enriching to recover obscured toxic meanings, discriminability-driven feature learning to strengthen critical features and suppress irrelevant ones, and historical capability replay to preserve previously learned detection capabilities. Experiments on DynEscape and NoisyHate demonstrate its effectiveness against evolving perturbations.
+
+## Takeaways
+Static toxicity detection is insufficient against evolving evasion strategies, highlighting the importance of continual adaptation and long-term robustness. The study also suggests that preserving historical detection capabilities is essential for sustainable content moderation.
+
 # IO-X: Detecting and Attributing Content-Duplicating Influence Operations on X (WWW26)
 
 2026-09-01
