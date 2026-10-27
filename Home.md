@@ -189,3 +189,18 @@ GraphCogent organizes agents into Sensory, Buffer, and Execution modules. Sensor
 
 ## Takeaways
 The evaluated system improves graph-task accuracy and code executability, with token savings varying across tasks and baselines. Its central insight is to externalize graph state and constrain code generation, allowing LLMs to focus on task interpretation and tool decisions. GraphCogent demonstrates how structured data management and capability-aware tool use can make graph reasoning more reliable without requiring the model to maintain every intermediate state or generate an entire solution program.
+
+# SAHSD: Enhancing Hate Speech Detection in LLM-Powered Web Applications via Sentiment Analysis and Few-Shot Learning (WWW'25)
+
+2026-10-27
+
+分享者：黄帆
+
+## Motivation
+Existing hate speech detection methods often rely on extensive labeled data, which are difficult to obtain due to annotation costs and subjective labeling criteria. Meanwhile, the correlation between negative sentiment and hate speech suggests that abundant sentiment analysis data could provide complementary knowledge to improve few-shot detection.
+
+## Main content
+The paper proposes SAHSD, a two-stage prompt-based framework for few-shot hate speech detection. First, it leverages sentiment datasets to inject sentiment knowledge into a pretrained language model through prompt tuning. Second, it incorporates learned sentiment prompts and predicted sentiment labels into hate speech detection, fine-tuning the model with limited labeled samples.
+
+## Takeaways
+SAHSD achieves near-perfect F1 scores with only 64 training samples and demonstrates strong cross-dataset generalization, highlighting the effectiveness of auxiliary knowledge transfer, although sentiment is not always a reliable indicator of hate speech.
