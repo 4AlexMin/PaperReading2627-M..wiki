@@ -235,7 +235,7 @@ The paper proposes SAHSD, a two-stage prompt-based framework for few-shot hate s
 ## Takeaways
 SAHSD achieves near-perfect F1 scores with only 64 training samples and demonstrates strong cross-dataset generalization, highlighting the effectiveness of auxiliary knowledge transfer, although sentiment is not always a reliable indicator of hate speech.
 
-# Leveraging Exposure Networks for Detecting Fake News Sources (KDD24)
+# Leveraging Exposure Networks for Detecting Fake News Sources (KDD'24)
 
 2026-11-3
 
