@@ -222,6 +222,21 @@ The evaluated system improves graph-task accuracy and code executability, with t
 
 # SAHSD: Enhancing Hate Speech Detection in LLM-Powered Web Applications via Sentiment Analysis and Few-Shot Learning (WWW'25)
 
+2026-10-13
+
+分享者：臧健翔
+
+## Motivation
+Traditional reward model benchmarks primarily evaluate response-level preference accuracy, which may not reliably predict downstream policy performance after reinforcement learning. RMEval investigates whether a reward model’s ability to recover the quality ranking of different policies provides a more informative evaluation criterion.
+
+## Main content
+The paper introduces RMEval, a framework that evaluates reward models through global ranking consistency. It collects responses from policies of varying quality, including checkpoints from RL training, and measures how consistently a reward model’s assessments align with a reference policy ranking. Experiments examine different reward model types, policy families, and sampling configurations, and assess the relationship between ranking consistency and downstream RL performance.
+
+## Takeaways
+RMEval shows stronger predictive relationships with downstream RL performance than traditional preference-accuracy benchmarks in the reported experiments. The results also suggest that larger reward models are not necessarily better and that performance varies across policy families. Additional analyses indicate its potential to reveal reward hacking and excessive refusal, although interpretation depends on the reliability of the reference policy ranking.
+
+# RMEval: Bridging Reward Model Evaluation and Policy Evaluation through Ranking Consistency (KDD’26)
+
 2026-10-27
 
 分享者：黄帆
