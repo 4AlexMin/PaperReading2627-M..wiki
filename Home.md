@@ -234,3 +234,20 @@ The paper proposes SAHSD, a two-stage prompt-based framework for few-shot hate s
 
 ## Takeaways
 SAHSD achieves near-perfect F1 scores with only 64 training samples and demonstrates strong cross-dataset generalization, highlighting the effectiveness of auxiliary knowledge transfer, although sentiment is not always a reliable indicator of hate speech.
+
+# Leveraging Exposure Networks for Detecting Fake News Sources (KDD24)
+
+2026-11-3
+
+分享者：闵少杰
+
+## Motivation
+Identifying emerging low-credibility news sources requires continuous, costly labeling. Approaches based only on sharing activity also overlook potential **exposed** audiences who do not actively share news, missing information that could help characterize source credibility.
+
+## 主要内容
+The authors analyze over 10 million tweets shared by or available to 16,442 US voters during the 2016 election. They construct sharing and potential-exposure networks and combine network, audience, popularity, and text features to classify news domains. Exposure networks cover 49.6% more labeled sources and improve prediction in both retrospective and temporally ordered evaluations. Uncertainty-based active learning achieves performance close to exhaustive labeling using only 24.7% as many labels.
+
+## Takeaways
+The key contribution is leveraging **who could receive information, not just who actively shares it**, to improve source-credibility detection and coverage. Network and audience features are also more robust than text features in the paper’s temporal evaluation, while active learning reduces labeling requirements. Importantly, **potential exposure is not verified viewing**, and the predictions concern source credibility rather than individual claims or persuasive effects.
+
+Implication: exposure networks are informative for the prediction of new-source credibility.
