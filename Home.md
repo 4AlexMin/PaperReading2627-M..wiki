@@ -220,7 +220,7 @@ GraphCogent organizes agents into Sensory, Buffer, and Execution modules. Sensor
 ## Takeaways
 The evaluated system improves graph-task accuracy and code executability, with token savings varying across tasks and baselines. Its central insight is to externalize graph state and constrain code generation, allowing LLMs to focus on task interpretation and tool decisions. GraphCogent demonstrates how structured data management and capability-aware tool use can make graph reasoning more reliable without requiring the model to maintain every intermediate state or generate an entire solution program.
 
-# SAHSD: Enhancing Hate Speech Detection in LLM-Powered Web Applications via Sentiment Analysis and Few-Shot Learning (WWW'25)
+# RMEval: Bridging Reward Model Evaluation and Policy Evaluation through Ranking Consistency (KDD’26)
 
 2026-10-13
 
@@ -235,7 +235,8 @@ The paper introduces RMEval, a framework that evaluates reward models through gl
 ## Takeaways
 RMEval shows stronger predictive relationships with downstream RL performance than traditional preference-accuracy benchmarks in the reported experiments. The results also suggest that larger reward models are not necessarily better and that performance varies across policy families. Additional analyses indicate its potential to reveal reward hacking and excessive refusal, although interpretation depends on the reliability of the reference policy ranking.
 
-# RMEval: Bridging Reward Model Evaluation and Policy Evaluation through Ranking Consistency (KDD’26)
+
+# SAHSD: Enhancing Hate Speech Detection in LLM-Powered Web Applications via Sentiment Analysis and Few-Shot Learning (WWW'25)
 
 2026-10-27
 
