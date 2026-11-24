@@ -267,3 +267,22 @@ The authors analyze over 10 million tweets shared by or available to 16,442 US v
 The key contribution is leveraging **who could receive information, not just who actively shares it**, to improve source-credibility detection and coverage. Network and audience features are also more robust than text features in the paper’s temporal evaluation, while active learning reduces labeling requirements. Importantly, **potential exposure is not verified viewing**, and the predictions concern source credibility rather than individual claims or persuasive effects.
 
 Implication: exposure networks are informative for the prediction of new-source credibility.
+
+
+# Reducing Belief Deviation in Reinforcement Learning for Active Reasoning (ICLR’26 Oral)
+
+2026-11-10
+
+分享者：杜浩然
+
+## Motivation
+
+Active reasoning requires LLM agents to gather missing information through multiple interactions and track what they have learned. Imperfect belief updates can cause agents to lose track of the problem state and repeat uninformative actions. During reinforcement learning, these unproductive trajectory tails can also distort the credit assigned to useful earlier actions, making effective exploration harder to learn.
+
+## Main content
+
+The paper models active reasoning as a partially observable Markov decision process (POMDP) and analyzes how belief deviation can lead to belief traps. It proposes T³ (Truncating Belief-Trapped Trajectories), which uses observable signals, such as repeated queries or stalled candidate elimination, to stop unproductive training rollouts. T³ integrates with PPO, GRPO, and GSPO and is evaluated on five tasks: GuessNumbers, SituationPuzzles, CircuitDecoding, PreferenceEstimation, and MovieRecommendation.
+
+## Takeaways
+
+T³ improves task performance and training stability while reducing token consumption in the evaluated settings. For example, GRPO’s GuessNumbers accuracy increases from 61.26% to 91.36%. The central insight is that controlling trajectory quality helps preserve learning signals from informative exploration. These results suggest that reliable active reasoning benefits from recognizing when interaction stops making progress, with broader applications depending on suitable progress indicators for different environments.
