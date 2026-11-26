@@ -286,3 +286,18 @@ The paper models active reasoning as a partially observable Markov decision proc
 ## Takeaways
 
 T³ improves task performance and training stability while reducing token consumption in the evaluated settings. For example, GRPO’s GuessNumbers accuracy increases from 61.26% to 91.36%. The central insight is that controlling trajectory quality helps preserve learning signals from informative exploration. These results suggest that reliable active reasoning benefits from recognizing when interaction stops making progress, with broader applications depending on suitable progress indicators for different environments.
+
+# Unmasking the Web of Deceit: Uncovering Coordinated Activity to Expose Information Operations on Twitter (WWW24)
+
+2026-11-26
+
+分享者：闵少杰
+
+## Motivation
+Coordination detection often relies on a single behavioral trace and strong pairwise similarity, potentially overlooking diverse campaign tactics and coordination visible only through broader network structure.
+
+## 主要内容
+The authors analyze approximately 49M IO tweets, alongside control accounts, across six country groupings. They construct five account-similarity networks from co-retweeting, shared URLs, hashtag sequences, fast retweeting, and textual similarity. Pruning accounts by eigenvector centrality improves detection over filtering weak edges, while combining the networks captures complementary behaviors. Node2Vec embeddings of the combined network with a random forest achieve average AUC 0.94 and F1 0.82 in within-dataset cross-validation.
+
+## Takeaways
+**Network position and complementary behavioral traces help reveal coordinated participants.** Strong pairwise similarity alone can miss accounts embedded in broader coordination structures. However, these results concern detecting platform-attributed IO accounts: similarity-network centrality does not measure influence, and coordination alone does not establish deceptive intent.
