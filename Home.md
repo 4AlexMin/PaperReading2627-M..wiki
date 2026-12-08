@@ -316,7 +316,7 @@ The authors analyze approximately 49M IO tweets, alongside control accounts, acr
 ## Takeaways
 **Network position and complementary behavioral traces help reveal coordinated participants.** Strong pairwise similarity alone can miss accounts embedded in broader coordination structures. However, these results concern detecting platform-attributed IO accounts: similarity-network centrality does not measure influence, and coordination alone does not establish deceptive intent.
 
-# The Dynamics of (Not) Unfollowing Misinformation Spreaders
+# The Dynamics of (Not) Unfollowing Misinformation Spreaders(WWW'24)
 
 2026-12-06
 
