@@ -235,6 +235,20 @@ The paper introduces RMEval, a framework that evaluates reward models through gl
 ## Takeaways
 RMEval shows stronger predictive relationships with downstream RL performance than traditional preference-accuracy benchmarks in the reported experiments. The results also suggest that larger reward models are not necessarily better and that performance varies across policy families. Additional analyses indicate its potential to reveal reward hacking and excessive refusal, although interpretation depends on the reliability of the reference policy ranking.
 
+# Unsupervised Story Discovery from Continuous News Streams  via Scalable Thematic Embedding (SIGIR'23)
+
+2026-10-20
+
+分享者：罗雅萧
+
+## Motivation
+Existing approaches primarily rely on keyword statistics or static text embeddings, which fail to adequately capture semantic information and evolving themes. Moreover, directly encoding entire articles with pretrained language models may introduce irrelevant information and reduce clustering quality. Therefore, this work aims to develop an unsupervised online story discovery framework that considers thematic relevance, temporal dynamics, and computational efficiency.
+
+## Main Content
+The paper proposes USTORY, an unsupervised online story discovery framework consisting of two main components: theme- and time-aware dynamic embedding and novelty-aware adaptive clustering. The former identifies thematic keywords based on their recency, popularity, and distinctiveness, and dynamically constructs article and story representations through weighted embedding aggregation. The latter combines semantic similarity and keyword distributions to assign articles to existing stories or discover emerging ones. Additionally, sliding windows and lightweight story summaries enable efficient and scalable stream processing.
+
+## Takeaways
+Dynamic embedding and incremental clustering can help identify posts discussing the same event despite differences in wording and narrative perspectives, providing a foundation for subsequent content evolution analysis and coordinated behavior detection. 
 
 # SAHSD: Enhancing Hate Speech Detection in LLM-Powered Web Applications via Sentiment Analysis and Few-Shot Learning (WWW'25)
 
@@ -301,3 +315,18 @@ The authors analyze approximately 49M IO tweets, alongside control accounts, acr
 
 ## Takeaways
 **Network position and complementary behavioral traces help reveal coordinated participants.** Strong pairwise similarity alone can miss accounts embedded in broader coordination structures. However, these results concern detecting platform-attributed IO accounts: similarity-network centrality does not measure influence, and coordination alone does not establish deceptive intent.
+
+# The Dynamics of (Not) Unfollowing Misinformation Spreaders
+
+2026-12-06
+
+分享者：罗雅萧
+
+## Motivation
+Existing studies on misinformation primarily focus on how users become exposed to misinformation, while little is known about how they disengage from misinformation sources. It remains unclear whether users naturally sever their connections with misinformation spreaders and what factors influence such decisions. Understanding these dynamics is important for determining whether misinformation exposure is self-correcting or self-reinforcing and for designing effective interventions.
+
+## Main Content
+This paper conducts a large-scale longitudinal study involving approximately 900,000 followers and 5,000 health misinformation spreaders on Twitter. The authors compare the unfollowing rates of misinformation spreaders and non-spreaders and employ logistic regression to identify predictors of unfollowing behavior. The results show that misinformation ties are highly persistent, with a monthly unfollowing rate of only 0.52%. Users are 31% more likely to unfollow non-misinformation spreaders. Reciprocity, initial misinformation exposure, posting frequency, and political ideology are identified as important predictors of unfollowing behavior.
+
+## Takeaways
+The association between higher initial exposure and increased unfollowing suggests a potential self-correcting mechanism, possibly driven by information redundancy or overload. 
