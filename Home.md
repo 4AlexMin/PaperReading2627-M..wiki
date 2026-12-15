@@ -330,3 +330,21 @@ This paper conducts a large-scale longitudinal study involving approximately 900
 
 ## Takeaways
 The association between higher initial exposure and increased unfollowing suggests a potential self-correcting mechanism, possibly driven by information redundancy or overload. 
+
+# Joint Similar User Exploration and Informative Behavior Guidance for Multi-Modal New Item Recommendation (WWW ’26)
+
+2026-12-15
+
+分享者：杜浩然
+
+## Motivation
+
+Multi-modal new item recommendation faces the cold-start problem, where newly introduced items have rich content features but lack historical interactions. Existing methods often struggle to identify users with genuinely similar preferences and distinguish informative behaviors from irrelevant ones. Moreover, historical interaction data provides supervision for recommendation but rarely indicates which past behaviors are most useful for a specific prediction.
+
+## Main content
+
+The paper proposes SuperG, a framework consisting of three modules. The Similar User Exploration Module (SUEM) learns user representations through contrastive learning to identify users with similar preferences. The Informative Behavior Mining Module (IBMM) leverages LLM feedback to train a personalized behavior retriever by minimizing the KL divergence between retrieval and feedback distributions. The Behavior-Guided Hybrid Recommendation Module (BHRM) integrates textual descriptions and multimodal embeddings into a unified prompt for final interaction prediction. SuperG is evaluated on three datasets including Amazon Baby, Clothes, and TikTok against 11 baselines.
+
+## Takeaways
+
+SuperG improves Recall@10 by 14.8%–16.9% over the strongest baselines across three datasets. Removing similar user selection causes the largest performance drop. The key insight is that existing interaction labels can teach a retriever which past behaviors matter without separate relevance annotations.
